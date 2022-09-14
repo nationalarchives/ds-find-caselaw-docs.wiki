@@ -19,6 +19,9 @@ the **Item**, but that would be "copies of the XML in different places".
 `FRBRdate`s are dates or date-times associated with important moments in the document's
 lifecycle (handed-down date, recieved by TRE, XML generated etc.)
 
+### TRE
+
+
 ### Manifestation
 **FRBR** name for a published entity. Whilst in the broader theory, this could refer to the
 DOCX vs. PDF vs. XML versions, or versions in English or Welsh, in practise this refers to 
