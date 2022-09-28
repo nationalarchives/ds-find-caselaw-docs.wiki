@@ -19,8 +19,14 @@ the **Item**, but that would be "copies of the XML in different places".
 `FRBRdate`s are dates or date-times associated with important moments in the document's
 lifecycle (handed-down date, recieved by TRE, XML generated etc.)
 
-### TRE
+### Ingester
+Takes the output of TRE (including a parsed XML) and uploads the various files and XML etc into Marklogic and S3.
 
+### TDR
+Transfer Digital Records service: the clerk can login and upload file which is exported into an S3 bucket as a BagIT package (a digital archives standard). Creates a checksum and checks the file is a DOCX and extracts some data. Might also be used to refer to the BagIT package it generates
+
+### TRE
+The TRansformation Engine takes a BagIT package and transfers it to Preservation (not yet live) and Access systems that need it. TRE runs the parser and sends a package to the Ingester.
 
 ### Manifestation
 **FRBR** name for a published entity. Whilst in the broader theory, this could refer to the
