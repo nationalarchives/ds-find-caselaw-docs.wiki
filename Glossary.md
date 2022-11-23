@@ -22,6 +22,9 @@ lifecycle (handed-down date, recieved by TRE, XML generated etc.)
 ### Ingester
 Takes the output of TRE (including a parsed XML) and uploads the various files and XML etc into Marklogic and S3.
 
+### Rules Engine
+Part of the Enrichment process. Has responsibility for identifying entities of interest in the judgment (ie citations, statutes, abbreviations) and marking them up. Crucially, a core part of it's functionality is to resolve malformed case law citations to their canonical forms.
+
 ### TDR
 Transfer Digital Records service: the clerk can login and upload file which is exported into an S3 bucket as a BagIT package (a digital archives standard). Creates a checksum and checks the file is a DOCX and extracts some data. Might also be used to refer to the BagIT package it generates
 
@@ -35,6 +38,3 @@ the XML generation process within TNA.
 
 ### Work
 **FRBR** name for the concept of a judgment. 
-
-### Rules Engine
-Part of the Enrichment process. Has responsibility for identifying entities of interest in the judgment (ie citations, statutes, abbreviations) and marking them up. Crucially, a core part of it's functionality is to resolve malformed case law citations to their canonical forms.
