@@ -35,3 +35,6 @@ the XML generation process within TNA.
 
 ### Work
 **FRBR** name for the concept of a judgment. 
+
+### Rules Engine
+Part of the Enrichment process. Has responsibility for identifying entities of interest in the judgment (ie citations, statutes, abbreviations) and marking them up. Crucially, a core part of it's functionality is to resolve malformed case law citations to their canonical forms.
