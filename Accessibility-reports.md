@@ -7,7 +7,7 @@
 
 Accessibility report for a sample judgment text – 24/06/2022
 
-#### 1. Summary
+### 1. Summary
 
 This report has been prepared in support of the sprint task to [review Judgment HTML and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
@@ -19,17 +19,17 @@ Based on this evaluation, the page does not meet WCAG 2.1, Conformance Level AA.
 
 Conformance evaluation of web accessibility requires a combination of [semi-automated evaluation tools](https://www.w3.org/WAI/ER/tools/) and manual evaluation by an experienced reviewer. The evaluation results in this report are based on evaluation conducted on 24 June 2022. The page may have changed since that time.
 
-## 3. Scope of the review 
+### 3. Scope of the review 
 
 A single sample judgment was included in this review: [Advanced Bionics AG &; Anor. v Med-El Elektromedizinische Gerate GMBH](https://caselaw.nationalarchives.gov.uk/ewhc/pat/2022/1345). This judgment was provided by the Editorial Team as representing one of the more structurally complex examples. 
 
 This is a basic evaluation against the 50 WCAG 2.1 AA Success Criteria using a single web browser (Safari 14.0.3) and VoiceOver. A fuller evaluation against the web browsers and assistive technologies specified in the Service Manual is necessary.
 
-## 4. Reviewer
+### 4. Reviewer
 
 The review was conducted by Gwyn Jones, Lead Frontend Developer, using the [WCAG-EM report tool](https://www.w3.org/WAI/eval/report-tool/) and based on the Web Content Accessibility Guidelines Evaluation Methodology.
 
-## 5. Results and recommended actions
+### 5. Results and recommended actions
 
 The page was reviewed against all 50 WCAG 2.1 A and AA Success Criteria:
 
@@ -39,9 +39,9 @@ The page was reviewed against all 50 WCAG 2.1 A and AA Success Criteria:
 * 24 Not present
 * 0 Not checked
 
-### All results
+#### All results
 
-#### 1.1.1 Non-Text Content 
+** 1.1.1 Non-Text Content **
 
 W3C [describe the intent of 1.1.1](https://www.w3.org/TR/UNDERSTANDING-WCAG20/text-equiv-all.html) as:
 
