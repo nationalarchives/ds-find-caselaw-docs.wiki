@@ -7,7 +7,7 @@
 
 Accessibility report for a sample judgment text – 24/06/2022
 
-## 1. Summary
+### 1. Summary
 
 This report has been prepared in support of the sprint task to [review Judgment HTML and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
