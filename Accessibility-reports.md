@@ -15,7 +15,7 @@ The review process is described in Section 5 below and is based on evaluation de
 
 Based on this evaluation, the page does not meet WCAG 2.1, Conformance Level AA. Detailed review results are available in Section 6 below. Resources for follow-up study are listed in Section 7 below. Feedback on this evaluation is welcome.
 
-## 2. Background about evaluation
+### 2. Background about evaluation
 
 Conformance evaluation of web accessibility requires a combination of [semi-automated evaluation tools](https://www.w3.org/WAI/ER/tools/) and manual evaluation by an experienced reviewer. The evaluation results in this report are based on evaluation conducted on 24 June 2022. The page may have changed since that time.
 
