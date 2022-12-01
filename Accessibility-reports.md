@@ -1,11 +1,11 @@
-## Accessibility reports - contents
+# Accessibility reports - contents
 [Accessibility report for a sample judgment text – 24/06/2022](#24/06/2022)
 
 
 
 ***
 
-Accessibility report for a sample judgment text – 24/06/2022
+## Accessibility report for a sample judgment text – 24/06/2022
 
 ### 1. Summary
 
