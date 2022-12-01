@@ -1,6 +1,4 @@
-Welcome to the ds-caselaw-public-access-service wiki!
-
-# Welcome to the Find case law service documentation wiki!
+Welcome to the ds-caselaw-public-access-service documentation wiki!
 
 This is where you will find our user research & feedback, design, accessibility and technical documentation. 
 
