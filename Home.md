@@ -15,8 +15,7 @@ This contents list will help you navigate around our documentation. You can alwa
 *  [Design documentation](#Design-documentation)
 *  [Technical documentation](#Technical-documentation)
 *  [Accessibility documentation](#Accessibility-documentation)
-
-[[Glossary]]
+*  [[Glossary]]
 
 ***
 
