@@ -25,7 +25,13 @@ This is where we will list our user research documentation contents.
 
 ### Design documentation
 
-This is where we will list our design documentation contents.
+This is our current content list of design documentation.
+
+| **Information type** | **Description** |
+ — — | — -
+| info one | this is the first part of the description element of the table |
+| info two | this is the second part of the description element of the table |
+| info three | this is the third part of the description element of the table |
 
 ***
 
