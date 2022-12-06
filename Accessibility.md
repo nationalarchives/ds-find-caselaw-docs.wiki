@@ -1,0 +1,1 @@
+*  [Accessibility report for a sample judgment text – 24/06/2022](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/%E2%80%93-Accessibility-of-sample-judgment)
