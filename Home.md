@@ -28,10 +28,4 @@ This is our current content list of design documentation.
 | info two | this is the second part of the description element of the table |
 | info three | this is the third part of the description element of the table |
 
-### Accessibility documentation
-
-*  [Accessibility report for a sample judgment text – 24/06/2022](https://github.com/nationalarchives/ds-caselaw-public-ui/wiki/%E2%80%93-Accessibility-of-sample-judgment)
-
-
-
 
