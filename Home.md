@@ -1,6 +1,6 @@
-# Welcome to the ds-caselaw-public-access-service documentation wiki!
+# The National Archives Find Case Law: Research, design and feedback
 
-This is where you will find our user research & feedback, design, accessibility and technical documentation. 
+This is where you will find documentation covering user research (including feedback), design decisions and accessibility for the service. 
 
 As the **Find case law** service develops and matures, our aim is to iteratively capture and document our research findings and design solutions so that anyone reviewing our work can easily see the progression of the service as well as understand why and how we have made our decisions over time.    
 
