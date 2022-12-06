@@ -3,8 +3,18 @@
 We have utilised the following UI design components from Government Design System (GDS):
 
 * [Phase banner](#Phase-banner)
-* Breadcrumbs
-* Search
-* Cookie Banners
+* [Breadcrumbs](#Breadcrumbs)
+* [Search](#Search)
+* [Cookie Banners](#Cookie Banners)
 
 ## Phase banner
+Some text will go here...
+
+## Breadcrumbs
+Some text will go here...
+
+## PSearch
+Some text will go here...
+
+## Cookie Banners
+Some text will go here...
