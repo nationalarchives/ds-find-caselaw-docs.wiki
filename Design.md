@@ -1,3 +1,3 @@
 | Documentation | Description |
 | --- | --- |
-| [[UI components from GDS]]  | A list of user interface components we have copied GDS design patterns for.  |
+| [[UI components]]  | A list of user interface components we have built with reference to the GDS.  |
