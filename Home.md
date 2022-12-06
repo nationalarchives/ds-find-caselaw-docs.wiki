@@ -4,14 +4,21 @@ As the Find Case Law service develops and matures, our aim is to iteratively cap
 
 ***
 
-## Main list of contents
+## Contents
 
 This contents list will help you navigate around our documentation. You can always come back to this page by selecting the link in the footer of any page.
+
 *  [User research documentation](#User-research)
 *  [Design documentation](#Design-documentation)
 *  [Technical documentation](#Technical-documentation)
 *  [Accessibility documentation](#Accessibility-documentation)
-*  [[Glossary]] - opens new page
+*  [[Glossary of terms|Glossary]]
+
+### Kept elsewhere
+
+Some pieces of documentation are stored elsewhere:
+
+*  [Technical documentation](https://github.com/nationalarchives/ds-find-caselaw-docs/tree/main/doc)
 
 ***
 
