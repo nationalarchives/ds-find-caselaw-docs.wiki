@@ -8,8 +8,6 @@ We have utilised the following UI design components from Government Design Syste
 * [Cookie Banners](#Cookie-banners)
 
 
-***
-
 
 ## Phase banner
 Some text will go here...
