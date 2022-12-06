@@ -2,8 +2,8 @@
 
 We have utilised the following UI design components from Government Design System (GDS):
 
-* Alpha banner
+* Phase banner
 * Breadcrumbs
 * Search
-* Cookie Banner
+* Cookie Banners
 
