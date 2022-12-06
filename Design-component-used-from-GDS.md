@@ -5,7 +5,7 @@ We have utilised the following UI design components from Government Design Syste
 * [Phase banner](#Phase-banner)
 * [Breadcrumbs](#Breadcrumbs)
 * [Search](#Search)
-* [Cookie Banners](#Cookie Banners)
+* [Cookie Banners](#Cookie-banners)
 
 ## Phase banner
 Some text will go here...
