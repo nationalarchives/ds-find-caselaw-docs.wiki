@@ -15,17 +15,5 @@ This contents list will help you navigate around our documentation. You can alwa
 
 Some pieces of documentation are stored elsewhere:
 
-*  [Technical documentation](https://github.com/nationalarchives/ds-find-caselaw-docs/tree/main/doc)
-
-## Design documentation
-
-This is our current content list of design documentation.
-
-| **Information type** | 
-**Description** |
- — — | — -
-| info one | this is the first part of the description element of the table |
-| info two | this is the second part of the description element of the table |
-| info three | this is the third part of the description element of the table |
-
+*  [Technical documentation](https://github.com/nationalarchives/ds-find-caselaw-docs/tree/main/doc) (in the `ds-find-caselaw-docs` repository)
 
