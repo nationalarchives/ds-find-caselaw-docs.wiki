@@ -1,14 +1,6 @@
-# Accessibility reports - quick links
-[Accessibility report for a sample judgment text – 24/06/2022](#Accessibility-report-for-a-sample-judgment-text)
+# Accessibility report for a sample judgment text – 24/06/2022
 
-
-
-***
-
-
-## Accessibility report for a sample judgment text – 24/06/2022
-
-### 1. Summary
+## 1. Summary
 
 This report has been prepared in support of the sprint task to [review Judgment HTML and formatting](https://trello.com/c/BAcpOfm8). It describes the conformance of a sample judgment with [W3C’s Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/).
 
@@ -16,21 +8,21 @@ The review process is described in Section 5 below and is based on evaluation de
 
 Based on this evaluation, the page does not meet WCAG 2.1, Conformance Level AA. Detailed review results are available in Section 6 below. Resources for follow-up study are listed in Section 7 below. Feedback on this evaluation is welcome.
 
-### 2. Background about evaluation
+## 2. Background about evaluation
 
 Conformance evaluation of web accessibility requires a combination of [semi-automated evaluation tools](https://www.w3.org/WAI/ER/tools/) and manual evaluation by an experienced reviewer. The evaluation results in this report are based on evaluation conducted on 24 June 2022. The page may have changed since that time.
 
-### 3. Scope of the review 
+## 3. Scope of the review 
 
 A single sample judgment was included in this review: [Advanced Bionics AG &; Anor. v Med-El Elektromedizinische Gerate GMBH](https://caselaw.nationalarchives.gov.uk/ewhc/pat/2022/1345). This judgment was provided by the Editorial Team as representing one of the more structurally complex examples. 
 
 This is a basic evaluation against the 50 WCAG 2.1 AA Success Criteria using a single web browser (Safari 14.0.3) and VoiceOver. A fuller evaluation against the web browsers and assistive technologies specified in the Service Manual is necessary.
 
-### 4. Reviewer
+## 4. Reviewer
 
 The review was conducted by Gwyn Jones, Lead Frontend Developer, using the [WCAG-EM report tool](https://www.w3.org/WAI/eval/report-tool/) and based on the Web Content Accessibility Guidelines Evaluation Methodology.
 
-### 5. Results and recommended actions
+## 5. Results and recommended actions
 
 The page was reviewed against all 50 WCAG 2.1 A and AA Success Criteria:
 
@@ -40,7 +32,7 @@ The page was reviewed against all 50 WCAG 2.1 A and AA Success Criteria:
 * 24 Not present
 * 0 Not checked
 
-#### All results
+### All results
 
 ** 1.1.1 Non-Text Content **
 
@@ -54,22 +46,22 @@ Those images that do not have a text alternative are informative (rather than de
 
 > "The diagram below shows these cylinder magnets in the housing and the different axis of rotation." 
 
-#### 1.2.1: Audio-only and Video-only (Prerecorded)	
+### 1.2.1: Audio-only and Video-only (Prerecorded)	
 Not present
 
-#### 1.2.2: Captions (Prerecorded)	
+### 1.2.2: Captions (Prerecorded)	
 Not present
 
-#### Audio Description or Media Alternative (Prerecorded)	
+### Audio Description or Media Alternative (Prerecorded)	
 Not present
 
-#### 1.2.4: Captions (Live)	
+### 1.2.4: Captions (Live)	
 Not present
 
-#### 1.2.5: Audio Description (Prerecorded)	
+### 1.2.5: Audio Description (Prerecorded)	
 Not present
 
-#### 1.3.1: Info and Relationships 
+### 1.3.1: Info and Relationships 
 
 W3C [describe the intent of 1.3.1 as](https://www.w3.org/WAI/WCAG21/Understanding/info-and-relationships.html)
 
@@ -82,7 +74,7 @@ W3C [describe the intent of 1.3.1 as](https://www.w3.org/WAI/WCAG21/Understandin
 * using structural markup in a way that does not represent relationships in the content. For example, there are paragraphs styled to look like headings, lists and quotes. (https://www.w3.org/WAI/WCAG21/Techniques/failures/F43)
 * not correctly marking up table headers by including headers in table data cells (https://www.w3.org/WAI/WCAG21/Techniques/failures/F91).
 
-#### 1.3.2 Meaningful sequence
+### 1.3.2 Meaningful sequence
  
 W3C [describe the intent of 1.3.1 as](https://www.w3.org/TR/UNDERSTANDING-WCAG20/content-structure-separation-sequence.html):
 
@@ -90,16 +82,16 @@ W3C [describe the intent of 1.3.1 as](https://www.w3.org/TR/UNDERSTANDING-WCAG20
 
 **This success criterion was failed because a HTML table is used for layout in the judgment header but the content does not make sense when linearised because the order of items is switched (https://www.w3.org/WAI/WCAG21/Techniques/failures/F49)**
 
-#### 1.3.3 Sensory Characteristics
+### 1.3.3 Sensory Characteristics
 Passed
 
-#### 1.3.4 Orientation
+### 1.3.4 Orientation
 Passed
 
-#### 1.3.5 Identify Input Purpose
+### 1.3.5 Identify Input Purpose
 Not present
 
-#### 1.4.1 Use of colour
+### 1.4.1 Use of colour
 
 W3C [describe the intent of 1.4.1 as](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color.html):
 
@@ -107,30 +99,30 @@ W3C [describe the intent of 1.4.1 as](https://www.w3.org/WAI/WCAG21/Understandin
 
 **This Success Criterion was failed because multiple diagrams use colour as the only visual means of conveying information.**
 
-#### 1.4.2 Audio Control
+### 1.4.2 Audio Control
 Not present
 
-#### 1.4.3 Contrast (Minimum)
+### 1.4.3 Contrast (Minimum)
 Passed
 
-#### 1.4.4 Resize text
+### 1.4.4 Resize text
 Passed
 
-#### 1.4.5 Images of text
+### 1.4.5 Images of text
 W3C [describe the intent of 1.4.5](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text) as:
 
 > The intent of this Success Criterion is to encourage authors, who are using technologies which are capable of achieving their desired default visual presentation, to enable people who require a particular visual presentation of text to be able to adjust the text presentation as needed. This includes people who require the text in a particular font size, foreground and background color, font family, line spacing or alignment.
 
 **This Success Criterion was failed because there are multiple examples where text has been embedded in images**
 
-#### 1.4.10 Reflow
+### 1.4.10 Reflow
 W3C [describe the intent of 1.4.10](https://www.w3.org/WAI/WCAG21/Understanding/reflow.html) as
 
 > The intent of this Success Criterion is to support people with low vision who need to enlarge text and read it in a single column. When the browser zoom is used to scale content to 400%, it reflows - i.e., it is presented in one column so that scrolling in more than one direction is not necessary. For people with low vision, enlarged text with reflow enables reading. It is critical. Enlargement enables perception of characters. Reflow enables tracking. Tracking is following along lines of text, including getting from the end of one line to the beginning of the next line.
 
 **This Success Criterion was failed because scrolling in multiple directions is necessary**
 
-#### 1.4.11 Non-text contrast
+### 1.4.11 Non-text contrast
 
 W3C [describe the intent of 1.4.11](https://www.w3.org/WAI/WCAG21/Understanding/non-text-contrast.html) as: 
 
@@ -138,65 +130,65 @@ W3C [describe the intent of 1.4.11](https://www.w3.org/WAI/WCAG21/Understanding/
 
 **This Success Criterion was failed because multiple diagrams within the judgment do not achieve a 3:1 contrast ratio**
 
-#### 1.4.12 Text spacing 
+### 1.4.12 Text spacing 
 Passed
 
-#### 1.4.13 Content on hover or focus
+### 1.4.13 Content on hover or focus
 Not present
 
-#### 2.1.1 Keyboard
+### 2.1.1 Keyboard
 Passed
 
-#### 2.1.2 No keyboard trap
+### 2.1.2 No keyboard trap
 Passed
 
-#### 2.1.4 Character keyboard shortcuts
+### 2.1.4 Character keyboard shortcuts
 Not present
 
-#### 2.2.1 Timing adjustable
+### 2.2.1 Timing adjustable
 Not present
 
-#### Pause, stop, hide
+### Pause, stop, hide
 Not present
 
-#### Three flashes or below threshold
+### Three flashes or below threshold
 Not present
 
-#### 2.4.1 Bypass blocks
+### 2.4.1 Bypass blocks
 Passed
 
-#### 2.4.2 Page titled
+### 2.4.2 Page titled
 Passed
 
-#### 2.4.3 Focus order 
+### 2.4.3 Focus order 
 Passed
 
-#### 2.4.4 Link purpose (In context)
+### 2.4.4 Link purpose (In context)
 Passed
 
-#### 2.4.5 Multiple ways
+### 2.4.5 Multiple ways
 Not present
 
-#### 2.4.6 Headings and labels
+### 2.4.6 Headings and labels
 Passed. It is worth noting that the only headings on the page are in the footer. Other than these headings there is no heading structure to the page. 
 
-#### 2.4.7 Focus visible
+### 2.4.7 Focus visible
 Passed 
 
-#### 2.5.1 Pointer gestures
+### 2.5.1 Pointer gestures
 Not present
 
-#### 2.5.2 Pointer cancellation
+### 2.5.2 Pointer cancellation
 Not present
 
-#### 2.5.3 Label in name
+### 2.5.3 Label in name
 Not present
 
-#### 2.5.4 Motion actuation
+### 2.5.4 Motion actuation
 Not present
 
-#### 3.1.1 Language of page 
+### 3.1.1 Language of page 
 Passed
 
-#### 3.1.2 Language of parts
+### 3.1.2 Language of parts
 Not present
