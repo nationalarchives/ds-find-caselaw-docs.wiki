@@ -7,7 +7,7 @@ We have utilised the following UI design components from Government Design Syste
 * [Search](#Search)
 * [Cookies](#Cookies)
 
-
+While the standard GDS branding is not present on the **Find Case law service**. The integrity of the original components has been maintained – meaning that their build, functionality and accessibility standards are the same as those used across government.  
 
 ## Phase banner
 Some text will go here...
