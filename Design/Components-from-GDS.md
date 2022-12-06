@@ -1,4 +1,4 @@
-# Design UI components
+# UI components from GDS
 
 We have utilised the following UI design components from Government Design System (GDS):
 
