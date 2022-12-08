@@ -1,0 +1,1 @@
+This is a placeholder page to explain how the **Find case law** service evolved from the beginning until Alpha launch in April 2022.
