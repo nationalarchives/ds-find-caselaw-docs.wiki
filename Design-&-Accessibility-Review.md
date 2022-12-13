@@ -1,4 +1,4 @@
-# 23 Nov - 6 Dec
+# 23 Nov - 6 Dec 2022
 ### Summary
 * 10-day sprint
 * A review of our current work and ways to improve accessibility
