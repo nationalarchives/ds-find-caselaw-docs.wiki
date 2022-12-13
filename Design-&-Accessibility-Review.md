@@ -1,4 +1,8 @@
 # 23 Nov - 6 Dec 2022
+### Review Goals
+* Design flaws across the service and finding a solution to make it consistent
+* Initial look at accessibility and ways to make our service usable for everyone
+
 ### Summary
 * 10-day sprint
 * A review of our current work and ways to improve accessibility
@@ -40,7 +44,7 @@
 2. Judgment toolbar buttons
 - 
 
-### Public and Editor User Interface (UI):
+### Combined Public and Editor User Interface (UI):
 1. Pagination design
 - 
 
@@ -53,7 +57,7 @@
 ***
 
 ## Accessibility review items:
-### Public and Editor User Interface (UI):
+### Combined Public and Editor User Interface (UI):
 1. Judgment download button
 - 
 
