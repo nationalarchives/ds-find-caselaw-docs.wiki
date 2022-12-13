@@ -1,4 +1,5 @@
 # Design and Accessibility Review - 23 Nov - 6 Dec
+### Summary
 * 10-day sprint
 * A review of our current work and ways to improve accessibility
 * 13 design review items 
@@ -7,8 +8,8 @@
 ***
 
 ## Design review items
-### Public UI:
-1. Call to action colour consistency
+### Public User Interface (UI):
+1. Call to action colour inconsistency
 - 
 
 2. Search buttons and filter links
@@ -32,14 +33,14 @@
 8. More download options panel
 - 
 
-### Editor UI:
+### Editor User Interface (UI):
 1. Footer design
 - 
 
 2. Judgment toolbar buttons
 - 
 
-### Public and Editor UI:
+### Public and Editor User Interface (UI):
 1. Pagination design
 - 
 
@@ -52,7 +53,7 @@
 ***
 
 ## Accessibility review items:
-### Public and Editor UI:
+### Public and Editor User Interface (UI):
 1. Judgment download button
 - 
 
