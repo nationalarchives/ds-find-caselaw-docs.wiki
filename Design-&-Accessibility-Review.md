@@ -62,4 +62,5 @@
 - 
 
 2. Homepage breadcrumbs accessibility
-- 
+We found that the Homepage breadcrumbs contain a hyperlink on the 'Find case law' label.
+This hyperlink is not required.
