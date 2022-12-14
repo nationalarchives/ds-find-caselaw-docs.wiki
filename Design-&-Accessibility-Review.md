@@ -12,7 +12,7 @@
 ***
 
 ## Design review items
-### Public User Interface (UI):
+### Public User Interface:
 1. Call to action colour inconsistency
 - 
 
@@ -37,14 +37,14 @@
 8. More download options panel
 - 
 
-### Editor User Interface (UI):
+### Editor User Interface:
 1. Footer design
 - 
 
 2. Judgment toolbar buttons
 - 
 
-### Combined Public and Editor User Interface (UI):
+### Combined Public and Editor User Interface:
 1. Pagination design
 - 
 
@@ -57,11 +57,11 @@
 ***
 
 ## Accessibility review items:
-### Combined Public and Editor User Interface (UI):
-1. Judgment download button
+### Combined Public and Editor User Interfaces:
+1. Judgment download button that appears on every judgment
  
-   The current **Download as a PDF** button that appears on every Judgment and Tribunal page could benefit by having a more descriptive read out to those using screen readers.
-   For example an Aria label 'Download Judgment as a PDF (512kb)'
+    * The current **Download as a PDF** button that appears on every Judgment and Tribunal page could benefit by having a more descriptive read out to those using screen readers.
+    *    For example an Aria label 'Download Judgment as a PDF (512kb)'
 
 
 2. Homepage breadcrumbs accessibility
