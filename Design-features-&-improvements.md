@@ -1,6 +1,4 @@
-# Design features and improvements
-
-## Table of contents  
+# Table of contents  
 
 
 | Website | Description |
