@@ -2,4 +2,4 @@
 | --- | --- |
 | [Alpha phase to design launch](https://github.com/nationalarchives/ds-find-caselaw-docs/wiki/Alpha-phase-design-launch)  | Outline and circumstances of how the service was initially implemented.  |
 | [Design & Accessibility review](https://github.com/nationalarchives/ds-find-caselaw-docs/wiki/Design-&-Accessibility-Review)  | A summary surrounding our design and accessibility reviews.  |
-| [Design features & fixes]()  | Documented design approach and solutions for new features and incumbent improvements.  |
+| [Design features & fixes]()  | Documented design approach and solutions for new features and improvements.  |
