@@ -3,11 +3,11 @@
 * Design flaws across the service and finding a solution to make it consistent
 * Initial look at accessibility and ways to make our service usable for everyone
 
-> ### Summary
-> * 10-day sprint
-> * A review of our current work and ways to improve accessibility
-> * 13 design review items 
-> * 2 accessibility review items 
+### Summary
+* 10-day sprint
+* A review of our current work and ways to improve accessibility
+* 13 design review items 
+* 2 accessibility review items 
 
 ***
 
