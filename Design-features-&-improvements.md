@@ -5,6 +5,6 @@
 
 | Website | Description |
 | --- | --- |
-| [Find Caselaw – Public website design ]()  | Design features and improvements dedicated to the public service website.  |
-| [Find  Caselaw – Editor website design]()  | Design features and improvements dedicated to the editor publishing website.  |
-| [Find Caselaw – Generic design]()  | This area documents design that is common across both websites.  |
+| [Find case law – Public website design ]()  | Design features and improvements dedicated to the public service website.  |
+| [Find case law – Editor website design]()  | Design features and improvements dedicated to the editor publishing website.  |
+| [Find case law – Generic design]()  | This area documents design that is common across both websites.  |
