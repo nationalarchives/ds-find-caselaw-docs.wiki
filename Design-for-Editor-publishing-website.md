@@ -8,4 +8,4 @@ While this site is not public, we want to document changes over time so that the
 
 Added extra sorting values for the Unpublished Judgments home screen.
 
-* This design improvement allows editors to sort unpublished judgments in priority order from High to Low and Low to High.
+* This allows editors to now sort unpublished judgments in priority order from **High to Low** and **Low to High**.
