@@ -59,8 +59,12 @@
 ## Accessibility review items:
 ### Combined Public and Editor User Interface (UI):
 1. Judgment download button
-- 
+ 
+   The current **Download as a PDF** button that appears on every Judgment and Tribunal page could benefit by having a more descriptive read out to those using screen readers.
+   For example an Aria label 'Download Judgment as a PDF (512kb)'
+
 
 2. Homepage breadcrumbs accessibility
-We found that the Homepage breadcrumbs contain a hyperlink on the 'Find case law' label.
-This hyperlink is not required.
+
+    * We found that the Homepage breadcrumbs contain a hyperlink on the 'Find case law' label.
+    * This hyperlink is not required.
