@@ -1,3 +1,5 @@
+## Table of contents
+
 | Documentation | Description |
 | --- | --- |
 | [Alpha phase to design launch](https://github.com/nationalarchives/ds-find-caselaw-docs/wiki/Alpha-phase-design-launch)  | **Coming soon –** Outline and circumstances of how the service was initially implemented.  |
