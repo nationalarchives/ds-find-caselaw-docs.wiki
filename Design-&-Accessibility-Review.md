@@ -44,7 +44,7 @@
 2. Judgment toolbar buttons
 - 
 
-### Combined Public and Editor User Interface:
+### Combined Public and Editor User Interfaces:
 1. Pagination design
 - 
 
