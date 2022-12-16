@@ -16,7 +16,8 @@ Added extra sorting values for the _Unpublished Judgments_ home screen.
 
 Added an 'Assign to me' button to the _Unpublished Judgments_ home screen.
 
-* This allows editors to assign an unpublished judgment to themselves. When selected; the button changes to a link that displays the editors first name. This will alert other editors that the unpublished judgment is being worked on by a colleague.
+* This allows editors to firstly see what judgments that have not been assigned and then select the button to assign it to themselves. 
+* When selected; the button changes to a link that displays the editors first name. This will show other editors that the unpublished judgment is being worked on by a colleague.
 
 ![assign-to-me-button-and-link](https://user-images.githubusercontent.com/102584881/208111272-5892752f-36df-48e5-bc8e-17d2a63a5218.png)
 
