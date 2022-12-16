@@ -8,7 +8,7 @@ While this site is not public, we want to document changes over time so that the
 ## Table of contents
 
 | Date | Type | Description |
-| --- | --- |
+| --- | --- | --- |
 | [14/12/2022](14/12/2022)  | Improvement  | Added extra sorting values for the _Unpublished Judgments_ home screen.  |
 | [16/12/2022](16/12/2022)  | Feature  |   | Added an 'Assign to me' button to the _Unpublished Judgments_ home screen.  |
 
