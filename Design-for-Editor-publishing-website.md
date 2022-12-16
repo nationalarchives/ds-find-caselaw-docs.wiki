@@ -31,6 +31,7 @@ Added an 'Assign to me' button to the _Unpublished Judgments_ home screen.
 * This allows editors to firstly see what judgments that have not been assigned and then select the button to assign it to themselves. 
 * When selected; the button changes to a link that displays the editors first name. This will show other editors that the unpublished judgment is being worked on by a colleague.
 
+![assign-to-me-button-and-link](https://user-images.githubusercontent.com/102584881/208122089-ca90ef91-f73f-4859-8d16-e799c11f9506.png)
 
 
 ***
