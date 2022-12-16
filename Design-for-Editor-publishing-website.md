@@ -9,8 +9,8 @@ While this site is not public, we want to document changes over time so that the
 
 | Date | Type | Description |
 | --- | --- | --- |
-| 14/12/2022  | Improvement  | [Added extra sorting values for the _Unpublished Judgments_ home screen](Added-extra-sorting-values)  |
-| 16/12/2022  | Feature     | [Added an 'Assign to me' button to the _Unpublished Judgments_ home screen](Added-an-'Assign-to-me')  |
+| 14/12/2022  | Improvement  | [Added extra sorting values for the _Unpublished Judgments_ home screen](added-extra-sorting-values)  |
+| 16/12/2022  | Feature     | [Added an 'Assign to me' button to the _Unpublished Judgments_ home screen](added-an-'Assign-to-me')  |
 
 
 ***
