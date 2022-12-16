@@ -4,6 +4,19 @@ While this site is not public, we want to document changes over time so that the
 
 ***
 
+
+## Table of contents
+
+| Date | Description |
+| --- | --- |
+| [14/12/2022](14/12/2022)  | **Coming soon –** Outline and circumstances of how the service was initially implemented.  |
+| [Design & Accessibility review](https://github.com/nationalarchives/ds-find-caselaw-docs/wiki/Design-&-Accessibility-Review)  | A summary surrounding our design and accessibility reviews.  |
+| [Design features & improvements](https://github.com/nationalarchives/ds-find-caselaw-docs/wiki/Design-features-&-improvements)  | Documented design approach and solutions for new features and improvements.  |
+
+
+***
+
+
 **14/12/2022**
 
 Added extra sorting values for the _Unpublished Judgments_ home screen.
