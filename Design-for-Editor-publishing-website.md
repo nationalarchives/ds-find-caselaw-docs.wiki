@@ -9,8 +9,8 @@ While this site is not public, we want to document changes over time so that the
 
 | Date | Type | Description |
 | --- | --- | --- |
-| 14/12/2022  | Improvement  | [Added extra sorting values for the _Unpublished Judgments_ home screen](#Added-extra-sorting-values)  |
-| 16/12/2022  | Feature     | [Added an 'Assign to me' button to the _Unpublished Judgments_ home screen](#Added-an-'Assign-to-me'-button)  |
+| 14/12/2022  | Improvement  | [Added extra sorting values for the _Unpublished Judgments_ home screen](#added-extra-sorting-values)  |
+| 16/12/2022  | Feature     | [Added an 'Assign to me' button to the _Unpublished Judgments_ home screen](#added-an-'Assign-to-me'-button)  |
 
 
 ***
@@ -18,7 +18,7 @@ While this site is not public, we want to document changes over time so that the
 
 **14/12/2022**
 
-Added extra sorting values for the _Unpublished Judgments_ home screen.
+# Added extra sorting values for the _Unpublished Judgments_ home screen.
 
 * This addition now enables editors to sort unpublished judgments in priority order from **High to Low** and **Low to High**.
 
@@ -26,7 +26,7 @@ Added extra sorting values for the _Unpublished Judgments_ home screen.
 
 **16/12/2022**
 
-Added an 'Assign to me' button to the _Unpublished Judgments_ home screen.
+# Added an 'Assign to me' button to the _Unpublished Judgments_ home screen.
 
 * This allows editors to firstly see what judgments that have not been assigned and then select the button to assign it to themselves. 
 * When selected; the button changes to a link that displays the editors first name. This will show other editors that the unpublished judgment is being worked on by a colleague.
