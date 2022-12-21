@@ -7,7 +7,7 @@ As the Find Case Law service develops and matures, our aim is to iteratively cap
 This contents list will help you navigate around our documentation. You can always come back to this page by selecting the link in the footer of any page.
 
 *  [[User research documentation|User research]]
-*  [[Design documentation|Design-home-page]]
+*  [[Design documentation|Design]]
 *  [[Accessibility documentation|Accessibility]]
 *  [[Glossary of terms|Glossary]]
 
