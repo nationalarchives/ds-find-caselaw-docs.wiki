@@ -18,7 +18,7 @@ This page documents generic design feature and improvement that are common acros
 
 ### Improved the mobile display of judgment party names content.
 
-* This improvement stops some words breaking into two lines when displayed ona mobile device, making it easier to read especially for users that are unfamiliar with some of the term used.
+* This improvement stops some words breaking into two lines when displayed on a mobile device, making it easier to read especially for users that are unfamiliar with some of the terms used.
 
 ***
 
