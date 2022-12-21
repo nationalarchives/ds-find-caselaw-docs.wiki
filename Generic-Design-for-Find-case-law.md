@@ -1,1 +1,24 @@
-This is an intro
+This page documents generic design feature and improvement that are common across both **Public** and **Editor publishing** Find case law websites.
+
+***
+
+
+## Table of contents
+
+| Date | Type | Description |
+| --- | --- | --- |
+| 20/12/2022  | Improvement  | [Improving legibility of judgment party names content on mobile devices   |
+
+
+
+***
+
+
+**20/12/2022** <a name="added-extra-sorting"></a>
+
+### Improved the mobile display of judgment party names content.
+
+* This improvement stops some words breaking into two lines when displayed ona mobile device, making it easier to read especially for users that are unfamiliar with some of the term used.
+
+***
+
