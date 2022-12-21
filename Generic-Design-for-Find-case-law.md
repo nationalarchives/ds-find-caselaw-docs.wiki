@@ -7,14 +7,14 @@ This page documents generic design feature and improvement that are common acros
 
 | Date | Type | Description |
 | --- | --- | --- |
-| 20/12/2022  | Improvement  | [Improving legibility of judgment party names content on mobile devices   |
+| 20/12/2022  | Improvement  | [Improving legibility of judgment party names content on mobile devices] (#mobile-party-display)   |
 
 
 
 ***
 
 
-**20/12/2022** <a name="added-extra-sorting"></a>
+**20/12/2022** <a name="mobile-party-display"></a>
 
 ### Improved the mobile display of judgment party names content.
 
