@@ -20,5 +20,8 @@ This page documents generic design feature and improvement that are common acros
 
 * This improvement stops some words breaking into two lines when displayed on a mobile device, making it easier to read especially for users that are unfamiliar with some of the terms used.
 
+![mobile-view-of party-names–current-and-improved](https://user-images.githubusercontent.com/102584881/209123031-1faf5611-8b5f-49d4-939f-34262befa7f5.png)
+
+
 ***
 
